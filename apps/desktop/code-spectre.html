@@ -1,0 +1,222 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>CODE SPECTRE • Local workspace</title>
+<style>*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0a0e12;--panel:#10161c;--border:#243039;--accent:#54e2c4;--muted:#9caeb9}
+body{margin:0;background:var(--bg);color:#edf4f7;font:14px "Segoe UI",Arial,sans-serif;display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
+svg{width:18px;height:18px;stroke-width:1.7;flex-shrink:0}
+aside,header,.panel,dialog{background:var(--panel)}
+aside{display:flex;flex-direction:column;border-right:1px solid var(--border)}
+.brand,.studio,header,button,.row,.entry,.search{display:flex;align-items:center;gap:11px}
+.brand,header{height:68px;padding:0 24px;border-bottom:1px solid var(--border)}
+.brand{font:bold 16px Arial;gap:5px;letter-spacing:.6px;white-space:nowrap}
+.brand svg{width:32px;height:38px;stroke-width:4;margin-right:4px}
+b,.brand svg,label,.active,.active svg,.studio span,.link{color:var(--accent)}
+small,label,em,.caps{display:block;font:11px monospace;letter-spacing:1.5px;text-transform:uppercase}
+small{margin:34px 15px 13px;color:#899aa9}
+nav,.bottom{padding:0 14px}
+button,input{border:1px solid #303e49;border-radius:7px;background:#151e26;font:inherit;color:inherit;padding:10px 15px}
+button{cursor:pointer;font-weight:500;justify-content:center}
+button:hover,.entry:hover{background:#1b2931}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+aside button{width:100%;justify-content:start;color:#afbecb;margin:3px 0;padding:12px 14px}
+aside button,header button,.link,.entry{background:transparent;border:0}
+.active{background:#12312f}
+.bottom{margin-top:auto;padding-top:45px}
+.studio{padding:21px 6px;border-top:1px solid var(--border);margin-top:17px;font:bold 12px Arial}
+.studio span{padding:11px;border-radius:9px;background:#173130}
+em{font:12px Arial;letter-spacing:0;text-transform:none;margin-top:5px}
+header,em,p,.caps,.entry,.muted{color:var(--muted)}
+header{background:transparent;padding:0 3.5%;font-size:13px}
+strong{color:#edf4f7;font-weight:500}
+.push{flex:1}
+i{width:7px;height:7px;background:var(--accent);border-radius:50%;box-shadow:0 0 10px #54e2c466}
+main{width:93%;margin:34px auto;max-width:1390px}
+.row{justify-content:space-between;flex-wrap:wrap}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.6px}
+h1{font-size:29px}
+h2{font-size:32px;margin-top:14px}
+h3{font-size:18px;letter-spacing:-.2px}
+#hero{position:relative;isolation:isolate;overflow:hidden;margin:25px 0;border-radius:14px;border:1px solid #26504e;padding:35px;background:linear-gradient(115deg,#101c21,#0a2225)}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+p{line-height:1.6;margin:9px 0 22px}
+.primary{background:var(--accent);border-color:transparent;color:#06211e;font-weight:bold}
+.primary:hover{background:#8ff9e2}
+.panel{border:1px solid var(--border);border-radius:12px;margin-top:22px;overflow:hidden}
+.pad{padding:22px}
+.entry,.caps{display:grid;grid-template-columns: minmax(0,2fr) 1fr .8fr 1fr 18px;text-align:left;width:100%;padding:16px 23px;border-top:1px solid var(--border);border-radius:0;gap:10px;font-size:13px}
+.entry strong{display:flex;align-items:center;gap:12px;min-width:0}
+.entry strong span,#crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.entry strong svg{box-sizing:content-box;padding:9px;background:#162f31;border-radius:8px;color:#59dfc7}
+.entry:nth-child(3n) strong svg{background:#25223b;color:#b6a2ff}
+.entry:nth-child(3n + 1) strong svg{background:#18293c;color:#7fbaf9}
+.caps{font-size:11px;background:#0d1319;padding-block:13px}
+.link{padding:5px;font-size:13px}
+.tag{font:12px monospace;color:#b6c7d4}
+.search input{width:100%;background:var(--bg)}
+pre{overflow:auto;max-height:52vh;padding:20px;background:#090d11;line-height:1.85;color:#a6e9da}
+dialog{width:min(450px,95%);border:1px solid var(--border);border-radius:12px;padding:25px}
+dialog::backdrop{background:#000a}
+dialog input{width:100%;margin-bottom:20px}
+[hidden]{display:none!important}
+body.drag{outline:3px dashed var(--accent);outline-offset:-8px}
+body.large{font-size:17px}
+.large .entry,.large pre{font-size:16px}
+@media(max-width:940px){body{grid-template-columns:190px minmax(0,1fr)}.brand{font-size:13px;padding:10px}.entry,.caps{grid-template-columns:minmax(0,2fr) 1fr 1fr 18px}.entry>:nth-child(2),.caps>:nth-child(2){display:none}canvas{opacity:.42}}
+@media(max-width:730px){body{display:block}aside{border:0}.brand{height:50px;font-size:16px}nav{display:flex;overflow:auto}aside button{width:auto;white-space:nowrap}small,.studio,header>svg{display:none}.bottom{position:absolute;right:0;top:0;padding:0}header{height:48px}main{margin:20px auto}#hero,.pad{padding:18px}h1{font-size:23px}.entry,.caps{padding:13px;grid-template-columns:minmax(0,2fr) 1fr 18px}.entry>:nth-child(4),.caps>:nth-child(4){display:none}canvas{opacity:.2}}
+</style>
+<aside>
+<div class="brand"><svg viewBox="0 0 40 44" fill="none" stroke="currentColor" stroke-width="4"><path d="M35 12 20 3 4 12v19l15 9 16-9v-9L20 13l-8 5v8l9 5 6-4"/></svg>CODE <b>SPECTRE</b></div>
+<nav><small>Workspace</small>
+<button data-page="Dashboard"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg> Dashboard</button>
+<button data-page="File explorer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"></path></svg> File explorer</button>
+<button data-page="Hex viewer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="4" height="6" rx="2"></rect><rect x="6" y="4" width="4" height="6" rx="2"></rect><path d="M6 20h4"></path><path d="M14 10h4"></path><path d="M6 14h2v6"></path><path d="M14 4h2v6"></path></svg> Hex viewer</button>
+<button data-page="Text viewer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="m5 12-3 3 3 3"></path><path d="m9 18 3-3-3-3"></path></svg> Text viewer</button>
+<small>Management</small>
+<button data-page="Cases"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12h.01"></path><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path><path d="M22 13a18.15 18.15 0 0 1-20 0"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg> Cases</button>
+<button data-page="Reports"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-3a2 2 0 0 1-2-2V2"></path><path d="M9 18a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h7l4 4v10a2 2 0 0 1-2 2Z"></path><path d="M3 7.6v12.8A1.6 1.6 0 0 0 4.6 22h9.8"></path></svg> Reports</button>
+<button data-page="Engines"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"></path><path d="m7 16.5-4.74-2.85"></path><path d="m7 16.5 5-3"></path><path d="M7 16.5v5.17"></path><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"></path><path d="m17 16.5-5-3"></path><path d="m17 16.5 4.74-2.85"></path><path d="M17 16.5v5.17"></path><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"></path><path d="M12 8 7.26 5.15"></path><path d="m12 8 4.74-2.85"></path><path d="M12 13.5V8"></path></svg> Engines</button>
+</nav>
+<div class="bottom"><button data-page="Settings"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></svg> Settings</button>
+<div class="studio"><span>SK</span><div>SK FORGE STUDIO<em>Frontend preview</em></div></div></div>
+</aside>
+<section><header><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg> Workspace <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg> <strong id="crumb"></strong><span class="push"></span><i></i>Local only <button title="Workspace help" aria-label="Workspace help" id="help"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg></button></header>
+<main><div class="row"><h1></h1><button id="newCase"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg> New case</button></div>
+<div id="hero"><canvas aria-hidden="true"></canvas><label>LOCAL WORKSPACE</label><h2>Inspect a file</h2><p>Drop files here or select them from your device.</p><button class="primary pick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" x2="12" y1="3" y2="15"></line></svg> Import files</button></div>
+<input type="file" hidden multiple id="picker">
+<div id="body"></div>
+</main></section>
+<dialog><form method="dialog"><h2 id="heading"></h2><p id="message"></p><input aria-label="Case name" maxlength="48" id="name"><div class="row"><button value="cancel" formnovalidate>Close</button><button value="ok" class="primary" id="ok">Create case</button></div></form></dialog>
+<template id="icons"><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg></span><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="m5 12-3 3 3 3"></path><path d="m9 18 3-3-3-3"></path></svg></span><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"></line><line x1="12" x2="12" y1="20" y2="4"></line><line x1="6" x2="6" y1="20" y2="14"></line></svg></span><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg></span><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></span><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></span><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg></span></template>
+<script>const $=s=>document.querySelector(s), body=$('#body'), picker=$('#picker'), dialog=$('dialog');
+const icon=i=>$('#icons').content.children[i].innerHTML;
+const sample=(name,text)=>new File([text],name);
+const cases=[{name:'Demo case',files:[
+ sample('workspace.json',JSON.stringify({project:'CODE SPECTRE',studio:'SK FORGE STUDIO',type:'Synthetic example',version:1},null,2)),
+ sample('measurements.csv','index,value\n'+Array.from({length:100},(_,i)=>i+','+i*i).join('\n')),
+ sample('readme.txt','CODE SPECTRE\nThis is a synthetic file for testing the local text and hex views.\nNo scan has been performed.')
+]}];
+const demos=new Set(cases[0].files);
+let current=cases[0], selected=current.files[0], page, generation=0;
+const escapeText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const size=n=>n.toLocaleString('en-US')+' B';
+const extension=f=>f.name.includes('.')?f.name.split('.').pop().slice(0,9).toUpperCase():'—';
+const origin=f=>demos.has(f)?'Demo':'Local';
+const action=(title,text)=>{ $('#heading').textContent=title;$('#message').textContent=text;
+ const create=title==='New case';
+ $('#ok').hidden=$('#name').hidden=!create;
+ $('#name').required=create;$('#name').value='';dialog.returnValue='';dialog.showModal() };
+dialog.onclose=()=>{
+ const name=$('#name').value.trim();
+ if(dialog.returnValue==='ok'&&name){current={name,files:[]};cases.push(current);selected=null;show('Dashboard')}
+};
+$('#name').pattern='.*\\S.*';
+$('#newCase').onclick=()=>action('New case','Create a temporary workspace. All cases clear when you reload or close this page.');
+$('#help').onclick=()=>action('Workspace help','Select a file to view its first 4 KiB. The graph is decorative. Files stay in this tab. No scanner, AI service or backend is connected.');
+function add(list){
+ if(!list.length)return;
+ if(list.length+current.files.length>100)return action('Case limit','Keep each case to 100 files or fewer.');
+ current.files.unshift(...list);selected=list[0];show('File explorer');
+}
+picker.onchange=()=>{add([...picker.files]);picker.value=''};
+document.ondragover=e=>{e.preventDefault();document.body.classList.add('drag')};
+document.ondragleave=()=>document.body.classList.remove('drag');
+document.ondrop=e=>{e.preventDefault();document.body.classList.remove('drag');if(!dialog.open)add([...e.dataTransfer.files])};
+document.onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.classList.contains('pick'))picker.click();
+ if(b.dataset.page)show(b.dataset.page);
+ if(b.dataset.file){selected=current.files[+b.dataset.file];show('Hex viewer')}
+ if(b.dataset.case){current=cases[+b.dataset.case];selected=current.files[0];show('Dashboard')}
+};
+const pick='<button class="primary pick">Import files</button>';
+function listing(query=''){
+ const rows=current.files.map((f,i)=>{
+ if(!f.name.toLowerCase().includes(query.toLowerCase()))return '';
+ const ext=extension(f);
+ return `<button class="entry" data-file="${i}"><strong>${icon(({TXT:0,JSON:1,CSV:2})[ext]??3)}<span dir="auto">${escapeText(f.name)}</span></strong><span class="tag">${escapeText(ext)}</span><span>${size(f.size)}</span><span>${origin(f)}</span>${icon(4)}</button>`;
+ }).filter(Boolean);
+ $('#list').innerHTML='<div class="caps"><span>File name</span><span>Extension</span><span>Size</span><span>Source</span><span></span></div>'+
+ ((page==='Dashboard'?rows.slice(0,5):rows).join('')||'<p class="pad">No files to show.</p>');
+}
+function exportList(){
+ const manifest={case:current.name,created:new Date().toISOString(),version:'0.1.0-preview',scope:'Session file list only. No integrity checks or analysis.',files:current.files.map((f,i)=>({id:i+1,name:f.name,bytes:f.size,source:origin(f)}))};
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(manifest,null,2)],{type:'application/json'}));a.download='case-inventory.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+}
+function hex(bytes){
+ const lines=[];
+ for(let i=0;i<bytes.length;i+=16){
+ const row=Array.from(bytes.slice(i,i+16));
+ lines.push(i.toString(16).padStart(8,'0')+'    '+row.map(n=>n.toString(16).padStart(2,'0')).join(' ').padEnd(48)+'   '+row.map(n=>n>=32&&n<127?String.fromCharCode(n):'.').join(''));
+ }
+ return lines.join('\n');
+}
+async function show(next){
+ const epoch=++generation;page=next;
+ $('h1').textContent=page;$('#crumb').textContent=current.name;
+ document.querySelectorAll('aside button').forEach(b=>{b.classList.toggle('active',b.dataset.page===page);b.setAttribute('aria-current',b.dataset.page===page?'page':'false')});
+ const home=page==='Dashboard';
+ $('#hero').hidden=!home;
+ if(home||page==='File explorer'){
+ body.innerHTML=`<div class="panel"><div class="pad row">${home?'<h3>Recent files</h3><button class="link" data-page="File explorer">View all '+icon(4)+'</button>':'<div class="search">'+icon(5)+'<input aria-label="Search filenames" placeholder="Search filenames"></div>'+pick}</div><div id="list"></div></div><p>Session only · ${current.files.length} files · No scans performed</p>`;
+ listing();if(!home)$('.search input').oninput=e=>listing(e.target.value);return;
+ }
+ body.innerHTML='<div class="panel pad" id="detail"></div>';
+ const d=$('#detail');
+ if(page==='Cases'){
+ d.innerHTML='<p>Temporary workspaces clear on reload.</p>'+cases.map((c,i)=>`<button class="link" data-case="${i}">${escapeText(c.name)} · ${c.files.length} files ${icon(4)}</button>`).join('');return;
+ }
+ if(page==='Settings'){
+ d.innerHTML='<label><input type="checkbox"> Larger text</label><p>Local session only. No storage or external connections. MCP and AI are unavailable in this preview.</p>';
+ const box=d.querySelector('input');box.checked=document.body.classList.contains('large');box.onchange=()=>document.body.classList.toggle('large',box.checked);return;
+ }
+ if(page==='Engines'){d.textContent='No analysis engines installed. This preview displays original file bytes and text only.';return}
+ if(page==='Reports'){
+ d.innerHTML='<h3>Case inventory</h3><p>Includes the case name, file names, sizes and source labels. Review before sharing. No file content or scan findings.</p><button>'+icon(6)+' Export JSON</button>';d.querySelector('button').onclick=exportList;return;
+ }
+ if(!selected){d.innerHTML='<p>Choose a file to inspect.</p>'+pick;return}
+ const isHex=page==='Hex viewer',other=isHex?'Text viewer':'Hex viewer';
+ d.innerHTML=`<div class="row"><h3 style="overflow-wrap:anywhere">${escapeText(selected.name)}</h3><button data-page="${other}">${other}</button></div><p>${origin(selected)} · ${size(selected.size)} · First 4 KiB only · Read-only${isHex?'':' · UTF-8, invalid bytes replaced'}</p><pre tabindex="0"></pre><button data-page="File explorer">Choose another file</button>`;
+ try{
+ const bytes=new Uint8Array(await selected.slice(0,4096).arrayBuffer());
+ if(epoch===generation)d.querySelector('pre').textContent=bytes.length?(isHex?hex(bytes):new TextDecoder().decode(bytes)):'Empty file';
+ }catch{d.querySelector('pre').textContent='File unavailable. Import it again.'}
+}
+const canvas=$('canvas');
+new ResizeObserver(()=>{
+ const w=canvas.clientWidth,h=canvas.clientHeight;if(!w)return;
+ canvas.width=w*2;canvas.height=h*2;const ctx=canvas.getContext('2d');ctx.scale(2,2);
+ const g=ctx.createLinearGradient(.33*w,0,w,0);g.addColorStop(0,'#36edcf00');g.addColorStop(.6,'#41ebcd');g.addColorStop(1,'#22adac');
+ ctx.strokeStyle=g;ctx.lineWidth=.8;
+ for(let j=0;j<56;j++){
+ ctx.beginPath();ctx.globalAlpha=.36+.43*Math.sin(j/17);
+ for(let x=w*.32;x<=w;x+=2){
+ const t=x/w,peak=(center,width)=>Math.exp(-(((t-center)/width)**2));
+ const y=148+j*1.95-peak(.76+j*.002,.077)*118-peak(.55+j*.003,.08)*54+Math.sin(t*28+j*.095)*19+Math.cos(t*47-j*.065)*9;
+ ctx.lineTo(x,y);
+ }
+ ctx.stroke();
+ }
+}).observe(canvas);
+show('Dashboard');
+</script></html>
+
+<!--
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+-->
