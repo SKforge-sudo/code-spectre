@@ -80,6 +80,14 @@ async function show(next){
  d.innerHTML='<label><input type="checkbox"> Larger text</label><p>Local session only. No storage or external connections. MCP and AI are unavailable in this preview.</p>';
  const box=d.querySelector('input');box.checked=document.body.classList.contains('large');box.onchange=()=>document.body.classList.toggle('large',box.checked);return;
  }
+ if(page==='Features'){
+   d.innerHTML='<p>Open a group to see what works today and what is planned.</p>'+
+     catalog.map(group=>`<details><summary>${escapeText(group.title)}</summary>
+       <p>${escapeText(group.status)}</p><label>Planned scope</label>
+       <ul>${group.items.map(item=>'<li>'+escapeText(item)+'</li>').join('')}</ul>
+     </details>`).join('');
+   return;
+ }
  if(page==='Engines'){d.textContent='No analysis engines installed. This preview displays original file bytes and text only.';return}
  if(page==='Reports'){
  d.innerHTML='<h3>Case inventory</h3><p>Includes the case name, file names, sizes and source labels. Review before sharing. No file content or scan findings.</p><button>'+icon(6)+' Export JSON</button>';d.querySelector('button').onclick=exportList;return;

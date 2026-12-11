@@ -357,3 +357,5 @@ Planning baseline. No runtime capability verified. Candidate names are provision
 |CS-24-06|Assessment|Design|Governance|—|None|—|Pending review|Private review|
 |CS-24-07|Release manifest|Design|Governance|—|None|—|Pending review|Private review|
 |CS-24-08|Remaining roadmap|Design|Governance|—|None|—|Pending review|Private review|
+
+The Features screen mirrors nine roadmap folders. Chromium UI tests verify the group count, workspace details and mobile width. This coverage tests navigation only.
