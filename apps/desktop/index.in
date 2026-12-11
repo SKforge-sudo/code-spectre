@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>CODE SPECTRE • Local workspace</title>
+<style>/*style*/</style>
+<aside>
+<div class="brand"><svg viewBox="0 0 40 44" fill="none" stroke="currentColor" stroke-width="4"><path d="M35 12 20 3 4 12v19l15 9 16-9v-9L20 13l-8 5v8l9 5 6-4"/></svg>CODE <b>SPECTRE</b></div>
+<nav><small>Workspace</small>
+<button data-page="Dashboard">@icon:LayoutDashboard Dashboard</button>
+<button data-page="File explorer">@icon:FolderOpen File explorer</button>
+<button data-page="Hex viewer">@icon:Binary Hex viewer</button>
+<button data-page="Text viewer">@icon:FileCode2 Text viewer</button>
+<small>Management</small>
+<button data-page="Cases">@icon:BriefcaseBusiness Cases</button>
+<button data-page="Reports">@icon:Files Reports</button>
+<button data-page="Engines">@icon:Boxes Engines</button>
+</nav>
+<div class="bottom"><button data-page="Settings">@icon:Settings2 Settings</button>
+<div class="studio"><span>SK</span><div>SK FORGE STUDIO<em>Frontend preview</em></div></div></div>
+</aside>
+<section><header>@icon:PanelsTopLeft Workspace @icon:ChevronRight <strong id="crumb"></strong><span class="push"></span><i></i>Local only <button title="Workspace help" aria-label="Workspace help" id="help">@icon:CircleHelp</button></header>
+<main><div class="row"><h1></h1><button id="newCase">@icon:Plus New case</button></div>
+<div id="hero"><canvas aria-hidden="true"></canvas><label>LOCAL WORKSPACE</label><h2>Inspect a file</h2><p>Drop files here or select them from your device.</p><button class="primary pick">@icon:Upload Import files</button></div>
+<input type="file" hidden multiple id="picker">
+<div id="body"></div>
+</main></section>
+<dialog><form method="dialog"><h2 id="heading"></h2><p id="message"></p><input aria-label="Case name" maxlength="48" id="name"><div class="row"><button value="cancel" formnovalidate>Close</button><button value="ok" class="primary" id="ok">Create case</button></div></form></dialog>
+<template id="icons"><span>@icon:FileText</span><span>@icon:FileCode2</span><span>@icon:ChartNoAxesColumn</span><span>@icon:File</span><span>@icon:ChevronRight</span><span>@icon:Search</span><span>@icon:Download</span></template>
+<script>/*app*/</script></html>
