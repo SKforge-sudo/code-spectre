@@ -1,3 +1,3 @@
-# Windows executable and driver metadata
+# CODE SPECTRE · Windows executable and driver metadata
 
-Scope of `packages/adapters/formats/pe` in the [architecture map](../../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/adapters/formats/pe` · [Architecture](../../../../architecture/README.md) · [Status](../../../../FEATURE_MATRIX.md)

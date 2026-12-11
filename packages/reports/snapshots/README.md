@@ -1,3 +1,3 @@
-# Immutable finding sets and evidence references
+# CODE SPECTRE · Immutable finding sets and evidence references
 
-Scope of `packages/reports/snapshots` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/reports/snapshots` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

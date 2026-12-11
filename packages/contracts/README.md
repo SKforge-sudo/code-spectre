@@ -1,6 +1,6 @@
-# Shared data contracts
+# CODE SPECTRE · Shared data contracts
 
-Scope of `packages/contracts` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/contracts` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
 
 - [adapters](adapters/README.md)
 - [cases](cases/README.md)

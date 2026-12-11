@@ -1,3 +1,5 @@
-# Html
+# CODE SPECTRE · Html
 
-Reserved for html within `packages/reports`. Directory only. Implementation and testing are pending.
+Escape evidence text and exclude executable content and remote dependencies from rendered reports.
+
+Design scope · `packages/reports/html` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

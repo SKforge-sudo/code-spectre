@@ -1,6 +1,6 @@
-# Versioned configuration specifications
+# CODE SPECTRE · Versioned configuration specifications
 
-Scope of `config` in the [architecture map](../architecture/README.md). This layout reserves space for development. See the [feature matrix](../FEATURE_MATRIX.md) for implementation status.
+Design scope · `config` · [Architecture](../architecture/README.md) · [Status](../FEATURE_MATRIX.md)
 
 - [defaults](defaults/README.md)
 - [profiles](profiles/README.md)

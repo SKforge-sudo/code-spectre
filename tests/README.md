@@ -1,6 +1,6 @@
-# Quality assurance
+# CODE SPECTRE · Quality assurance
 
-Scope of `tests` in the [architecture map](../architecture/README.md). This layout reserves space for development. See the [feature matrix](../FEATURE_MATRIX.md) for implementation status.
+Project guide · `tests` · [Architecture](../architecture/README.md) · [Status](../FEATURE_MATRIX.md)
 
 - [accessibility](accessibility/README.md)
 - [benchmarks](benchmarks/README.md)

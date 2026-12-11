@@ -1,4 +1,6 @@
-# Feature catalog
+# CODE SPECTRE · Feature catalog
+
+Open a brief for its planned scope. The browser build uses these files to populate the Features screen. Review [tested capabilities](../FEATURE_MATRIX.md) before relying on a feature.
 
 - [01 Advanced reverse engineering](01-advanced-reverse-engineering/README.md)
 - [02 Source code recovery](02-source-code-recovery/README.md)

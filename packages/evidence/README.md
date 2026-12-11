@@ -1,6 +1,6 @@
-# Case and evidence lifecycle
+# CODE SPECTRE · Case and evidence lifecycle
 
-Scope of `packages/evidence` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/evidence` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
 
 - [cases](cases/README.md)
 - [correlation](correlation/README.md)

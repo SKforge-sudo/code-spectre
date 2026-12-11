@@ -1,6 +1,16 @@
-# Unreleased
+# CODE SPECTRE · Changelog
 
-Initial design, upstream metadata snapshot, requirements register and review process. No application release.
+## Unreleased
 
-## Preview
-Added browser-only session cases, bounded file viewers and JSON inventory export.
+### Preview
+
+- Added temporary cases, multi-file import, filename search, bounded hex and text views, and JSON inventory export.
+- Added an offline feature catalog linked to nine development areas.
+
+### Documentation and distribution
+
+- Published the module map, capability register and upstream candidate review.
+- Documented setup, contribution workflow, data handling and private reporting.
+- Included the Feather MIT text alongside Lucide's notice in the standalone preview.
+
+No native application, analysis backend or stable release is included.

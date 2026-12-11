@@ -1,3 +1,3 @@
-# Case-scoped access decisions
+# CODE SPECTRE · Case-scoped access decisions
 
-Scope of `packages/security/permissions` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/security/permissions` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

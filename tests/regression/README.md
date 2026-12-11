@@ -1,3 +1,5 @@
-# Regression
+# CODE SPECTRE · Regression
 
-Reserved for regression within `tests`. Directory only. Implementation and testing are pending.
+Tie every synthetic reproduction to an issue, expected outcome and affected revision.
+
+Project guide · `tests/regression` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)

@@ -1,6 +1,6 @@
-# Job coordination and lifecycle
+# CODE SPECTRE · Job coordination and lifecycle
 
-Scope of `packages/core` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/core` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
 
 - [cache](cache/README.md)
 - [cancellation](cancellation/README.md)

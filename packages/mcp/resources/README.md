@@ -1,3 +1,3 @@
-# Approved case summaries and inventory views
+# CODE SPECTRE · Approved case summaries and inventory views
 
-Scope of `packages/mcp/resources` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/mcp/resources` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

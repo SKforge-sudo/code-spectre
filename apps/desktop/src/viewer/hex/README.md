@@ -1,3 +1,3 @@
-# Bounded byte ranges and offsets
+# CODE SPECTRE · Bounded byte ranges and offsets
 
-Scope of `apps/desktop/src/viewer/hex` in the [architecture map](../../../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `apps/desktop/src/viewer/hex` · [Architecture](../../../../../architecture/README.md) · [Status](../../../../../FEATURE_MATRIX.md)

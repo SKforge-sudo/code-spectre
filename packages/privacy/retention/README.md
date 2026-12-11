@@ -1,3 +1,5 @@
-# Retention
+# CODE SPECTRE · Retention
 
-Reserved for retention within `packages/privacy`. Directory only. Implementation and testing are pending.
+Distinguish session memory, cached results and user downloads. Document who controls deletion for each.
+
+Design scope · `packages/privacy/retention` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

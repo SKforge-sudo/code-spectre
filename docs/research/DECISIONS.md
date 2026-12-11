@@ -1,4 +1,4 @@
-# Initial selection review · 11 December 2026
+# CODE SPECTRE · Initial selection review · 11 December 2026
 
 [Repository observations](UPSTREAM.md) screen candidates for follow-up. Cost estimates below are qualitative. No engine was installed, benchmarked, audited or cleared for distribution. Before admission review a pinned tree, release cadence, security support, bundled notices, rules and data rights. Compare peak memory, startup and elapsed time on identical benign Windows fixtures. Reject unsupported builds, duplicate functionality or unbounded parsing.
 

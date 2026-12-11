@@ -1,6 +1,6 @@
-# Optional model integrations
+# CODE SPECTRE · Optional model integrations
 
-Scope of `packages/ai` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/ai` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
 
 - [citations](citations/README.md)
 - [cloud](cloud/README.md)

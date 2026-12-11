@@ -1,3 +1,5 @@
-# Benchmarks
+# CODE SPECTRE · Benchmarks
 
-Reserved for benchmarks within `tests`. Directory only. Implementation and testing are pending.
+Record hardware, operating system, build, fixture size, elapsed time and peak memory for comparable runs.
+
+Project guide · `tests/benchmarks` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)

@@ -1,3 +1,3 @@
-# Minimal and optional installation choices
+# CODE SPECTRE · Minimal and optional installation choices
 
-Scope of `config/profiles` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `config/profiles` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)

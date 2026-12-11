@@ -1,3 +1,3 @@
-# Imported verdicts, confidence and disputed results
+# CODE SPECTRE · Imported verdicts, confidence and disputed results
 
-Scope of `apps/desktop/src/threats` in the [architecture map](../../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `apps/desktop/src/threats` · [Architecture](../../../../architecture/README.md) · [Status](../../../../FEATURE_MATRIX.md)

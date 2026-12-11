@@ -1,3 +1,3 @@
-# Local event provenance and access history
+# CODE SPECTRE · Local event provenance and access history
 
-Scope of `packages/security/audit` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/security/audit` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

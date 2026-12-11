@@ -1,6 +1,6 @@
-# Future desktop host and platform integration
+# CODE SPECTRE · Future desktop host and platform integration
 
-Scope of `apps/desktop/native` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `apps/desktop/native` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)
 
 - [ipc](ipc/README.md)
 - [permissions](permissions/README.md)

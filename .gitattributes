@@ -1,0 +1,6 @@
+# Keep the reviewed notices, source inputs and preview checksums reproducible.
+LICENSE text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+apps/desktop/* text eol=lf
+*.png binary

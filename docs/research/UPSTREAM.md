@@ -1,4 +1,4 @@
-# Upstream metadata screen · 2026-12-11
+# CODE SPECTRE · Upstream metadata screen · 2026-12-11
 
 GitHub REST repository metadata. Push date can include automation. Archived is a flag, HTTP codes indicate failed lookups. Neither activity nor a detected SPDX identifier establishes maintenance quality or redistribution rights. NOASSERTION and unknown require manual review.
 

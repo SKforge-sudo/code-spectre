@@ -1,4 +1,4 @@
-# CODE SPECTRE architecture
+# CODE SPECTRE · Architecture map
 
 [Design constraints](../ARCHITECTURE.md) · [Status register](../FEATURE_MATRIX.md) · [Preview instructions](../INSTALLATION.md)
 

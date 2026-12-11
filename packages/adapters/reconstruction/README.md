@@ -1,3 +1,3 @@
-# Authorized reconstructed text with uncertainty and origin
+# CODE SPECTRE · Authorized reconstructed text with uncertainty and origin
 
-Scope of `packages/adapters/reconstruction` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/adapters/reconstruction` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

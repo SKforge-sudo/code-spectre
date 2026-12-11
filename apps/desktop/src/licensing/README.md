@@ -1,3 +1,3 @@
-# License findings and attribution review
+# CODE SPECTRE · License findings and attribution review
 
-Scope of `apps/desktop/src/licensing` in the [architecture map](../../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `apps/desktop/src/licensing` · [Architecture](../../../../architecture/README.md) · [Status](../../../../FEATURE_MATRIX.md)

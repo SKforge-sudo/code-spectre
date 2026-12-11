@@ -1,6 +1,6 @@
-# User-facing entry points
+# CODE SPECTRE · User-facing entry points
 
-Scope of `apps` in the [architecture map](../architecture/README.md). This layout reserves space for development. See the [feature matrix](../FEATURE_MATRIX.md) for implementation status.
+Design scope · `apps` · [Architecture](../architecture/README.md) · [Status](../FEATURE_MATRIX.md)
 
 - [cli](cli/README.md)
 - [desktop](desktop/README.md)

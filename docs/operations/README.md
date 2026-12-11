@@ -1,3 +1,3 @@
-# Backup, restore and offline maintenance instructions
+# CODE SPECTRE · Backup, restore and offline maintenance instructions
 
-Scope of `docs/operations` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Project guide · `docs/operations` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)

@@ -1,3 +1,5 @@
-# Jobs
+# CODE SPECTRE · Jobs
 
-Reserved for jobs within `packages/core`. Directory only. Implementation and testing are pending.
+Track queued, active, completed, failed and cancelled work. Keep incomplete results visibly distinct from negative findings.
+
+Design scope · `packages/core/jobs` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

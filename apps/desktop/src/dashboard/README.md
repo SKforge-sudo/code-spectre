@@ -1,3 +1,5 @@
-# Dashboard
+# CODE SPECTRE · Dashboard
 
-Reserved for dashboard within `apps/desktop/src`. Directory only. Implementation and testing are pending.
+Show recent files and label synthetic examples. Keep decorative graphics separate from analysis status.
+
+Design scope · `apps/desktop/src/dashboard` · [Architecture](../../../../architecture/README.md) · [Status](../../../../FEATURE_MATRIX.md)

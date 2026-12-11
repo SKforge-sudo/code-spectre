@@ -1,6 +1,6 @@
-# Software compliance review
+# CODE SPECTRE · Software compliance review
 
-Scope of `packages/compliance` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/compliance` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
 
 - [attribution](attribution/README.md)
 - [authentication](authentication/README.md)

@@ -1,3 +1,5 @@
-# Signatures
+# CODE SPECTRE · Signatures
 
-Reserved for signatures within `packages/adapters`. Directory only. Implementation and testing are pending.
+Report signature presence, trust source and verification time separately. An unavailable trust store yields an indeterminate result.
+
+Design scope · `packages/adapters/signatures` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

@@ -1,3 +1,3 @@
-# Redacted privacy and authentication policy findings
+# CODE SPECTRE · Redacted privacy and authentication policy findings
 
-Scope of `packages/compliance/authentication` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/compliance/authentication` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

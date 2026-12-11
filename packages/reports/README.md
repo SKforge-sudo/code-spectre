@@ -1,6 +1,6 @@
-# Reproducible report generation
+# CODE SPECTRE · Reproducible report generation
 
-Scope of `packages/reports` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/reports` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
 
 - [csv](csv/README.md)
 - [html](html/README.md)

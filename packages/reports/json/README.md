@@ -1,3 +1,5 @@
-# Json
+# CODE SPECTRE · Json
 
-Reserved for json within `packages/reports`. Directory only. Implementation and testing are pending.
+Version inventory and technical report schemas separately. The browser preview currently exports file inventory only.
+
+Design scope · `packages/reports/json` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

@@ -1,3 +1,3 @@
-# Translated labels and terminology review
+# CODE SPECTRE · Translated labels and terminology review
 
-Scope of `packages/reports/locales` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/reports/locales` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

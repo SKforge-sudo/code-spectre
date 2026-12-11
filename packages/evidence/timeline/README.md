@@ -1,3 +1,5 @@
-# Timeline
+# CODE SPECTRE · Timeline
 
-Reserved for timeline within `packages/evidence`. Directory only. Implementation and testing are pending.
+Preserve original timestamp strings, timezone assumptions and resolution alongside normalized events.
+
+Design scope · `packages/evidence/timeline` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

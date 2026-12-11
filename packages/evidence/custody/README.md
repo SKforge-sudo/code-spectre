@@ -1,3 +1,5 @@
-# Custody
+# CODE SPECTRE · Custody
 
-Reserved for custody within `packages/evidence`. Directory only. Implementation and testing are pending.
+Record actor, action, UTC timestamp and item identifiers for each transfer or review.
+
+Design scope · `packages/evidence/custody` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

@@ -1,3 +1,3 @@
-# Package identities, versions, licenses and source references
+# CODE SPECTRE · Package identities, versions, licenses and source references
 
-Scope of `packages/contracts/inventory` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/contracts/inventory` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

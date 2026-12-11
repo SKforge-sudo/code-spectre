@@ -1,3 +1,3 @@
-# Update channel metadata and rollback policy
+# CODE SPECTRE · Update channel metadata and rollback policy
 
-Scope of `distribution/updates` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `distribution/updates` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
