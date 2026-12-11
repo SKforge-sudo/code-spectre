@@ -10,3 +10,15 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 tools/check.py
+  preview:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/desktop
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: npm ci --ignore-scripts
+      - run: node --check app.js && node build.cjs
+      - run: git diff --exit-code -- code-spectre.html && sha256sum -c SHA256SUMS
