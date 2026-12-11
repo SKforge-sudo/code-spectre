@@ -359,3 +359,5 @@ Planning baseline. No runtime capability verified. Candidate names are provision
 |CS-24-08|Remaining roadmap|Design|Governance|—|None|—|Pending review|Private review|
 
 The Features screen mirrors nine roadmap folders. Chromium UI tests verify the group count, workspace details and mobile width. This coverage tests navigation only.
+
+Architecture review for CS-15-08 through CS-15-19 covers [folder ownership](architecture/README.md) and link validation via `python tools/check.py`. Runtime coverage remains unchanged.

@@ -1,5 +1,7 @@
 # CODE SPECTRE
 
+[Architecture map and folder index](architecture/README.md)
+
 **SK FORGE STUDIO** · Founder & Lead Architect **SK SANDY** · 404: INTO THE VOID · [Studio](https://skforgestudio.com/)
 
 Local-first desktop workspace for authorized file inspection, evidence review and licensing compliance. Target date **2027-01-01**, subject to testing and approval. [Try the browser preview](INSTALLATION.md). No native release or active scanners.

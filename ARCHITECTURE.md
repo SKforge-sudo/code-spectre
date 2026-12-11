@@ -1,5 +1,7 @@
 # Proposed architecture · owner review
 
+[Architecture map and folder index](architecture/README.md)
+
 Windows 11 first. Browser preview uses local session state, explicit file selection and bounded views. No server, real case persistence or privileged bridge in the preview. Later evaluate Tauri with WebView2 and Rust against Linux WebKitGTK and macOS WKWebView. No platform certified.
 
 |Boundary|Contract and failure handling|
