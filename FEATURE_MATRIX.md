@@ -1,6 +1,6 @@
 # Master capability register
 
-Planning baseline. No runtime capability verified. Candidate names are provisional. Review means no engine or license cleared. UI means original frontend with dependencies pending. Governance rows have no runtime dependency. W means Windows target only, no supported build. Gate means deferred until preview approval and individual scope review. Design means documentation only. No tests have run against an application.
+Planning baseline. No runtime capability verified. Candidate names are provisional. Review means no engine or license cleared. UI means original frontend with Lucide ISC and MIT icons. Governance rows have no runtime dependency. W means Windows target only, no supported build. Gate means deferred until preview approval and individual scope review. Design means documentation only. Preview rows refer to tests/ui/preview.py and Linux Chromium only.
 
 |ID|Capability|Status|Candidate and license|Platform|Tests|Verified|Limitation|Security control|
 |---|---|---|---|---|---|---|---|---|
@@ -185,7 +185,7 @@ Planning baseline. No runtime capability verified. Candidate names are provision
 |CS-11-20|Case ID|Gate|SQLite public domain|W|None|—|Unbuilt|Preserve source|
 |CS-11-21|Chain of custody|Gate|SQLite public domain|W|None|—|Unbuilt|Preserve source|
 |CS-11-22|Evidence manifest|Gate|SQLite public domain|W|None|—|Unbuilt|Preserve source|
-|CS-11-23|Case management|Gate|SQLite public domain|W|None|—|Unbuilt|Preserve source|
+|CS-11-23|Case management|Partial|UI|Linux Chromium|UI smoke|Browser preview|Session only, text or inventory only|Preserve source|
 |CS-11-24|Confidence|Gate|SQLite public domain|W|None|—|Unbuilt|Preserve source|
 |CS-11-25|False positive review|Gate|SQLite public domain|W|None|—|Unbuilt|Preserve source|
 |CS-12-01|Local default|Gate|Review|W|None|—|Unbuilt|Cite evidence|
@@ -221,7 +221,7 @@ Planning baseline. No runtime capability verified. Candidate names are provision
 |CS-13-15|Workspace permission|Gate|Review|W|None|—|Unbuilt|Approved IDs only|
 |CS-13-16|Least privilege|Gate|Review|W|None|—|Unbuilt|Approved IDs only|
 |CS-13-17|Validation|Gate|Review|W|None|—|Unbuilt|Approved IDs only|
-|CS-13-18|JSON|Gate|Review|W|None|—|Unbuilt|Approved IDs only|
+|CS-13-18|JSON|Partial|UI|Linux Chromium|UI smoke|Browser preview|Session only, text or inventory only|Approved IDs only|
 |CS-13-19|Audit log|Gate|Review|W|None|—|Unbuilt|Approved IDs only|
 |CS-13-20|Rate limits|Gate|Review|W|None|—|Unbuilt|Approved IDs only|
 |CS-13-21|Redaction|Gate|Review|W|None|—|Unbuilt|Approved IDs only|
@@ -230,13 +230,13 @@ Planning baseline. No runtime capability verified. Candidate names are provision
 |CS-13-24|No uploads|Gate|Review|W|None|—|Unbuilt|Approved IDs only|
 |CS-13-25|Installation|Gate|Review|W|None|—|Unbuilt|Approved IDs only|
 |CS-13-26|Compatibility tests|Gate|Review|W|None|—|Unbuilt|Approved IDs only|
-|CS-14-01|Dark theme|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-02|Branding|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-03|Drag and drop|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-04|Dashboard|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-05|File explorer|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-06|Source viewer|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-07|Read-only hex|Queued|UI|W|None|—|Unbuilt|Escape all content|
+|CS-14-01|Dark theme|Partial|UI|Browser|Pending|—|Preview only|Escape all content|
+|CS-14-02|Branding|Partial|UI|Browser|Pending|—|Preview only|Escape all content|
+|CS-14-03|Drag and drop|Partial|UI|Browser|Pending|—|Preview only|Escape all content|
+|CS-14-04|Dashboard|Partial|UI|Linux Chromium|UI smoke|Browser preview|Session only, text or inventory only|Escape all content|
+|CS-14-05|File explorer|Partial|UI|Linux Chromium|UI smoke|Browser preview|Session only, text or inventory only|Escape all content|
+|CS-14-06|Source viewer|Partial|UI|Linux Chromium|UI smoke|Browser preview|Session only, text or inventory only|Escape all content|
+|CS-14-07|Read-only hex|Partial|UI|Linux Chromium|UI smoke|Browser preview|Session only, text or inventory only|Escape all content|
 |CS-14-08|Resources|Queued|UI|W|None|—|Unbuilt|Escape all content|
 |CS-14-09|Symbols|Queued|UI|W|None|—|Unbuilt|Escape all content|
 |CS-14-10|Control flow|Queued|UI|W|None|—|Unbuilt|Escape all content|
@@ -246,13 +246,13 @@ Planning baseline. No runtime capability verified. Candidate names are provision
 |CS-14-14|Forensic workspace|Queued|UI|W|None|—|Unbuilt|Escape all content|
 |CS-14-15|Assistant|Queued|UI|W|None|—|Unbuilt|Escape all content|
 |CS-14-16|MCP settings|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-17|Engines|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-18|Cases|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-19|Report center|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-20|Settings|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-21|Accessibility|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-22|Owner preview|Queued|UI|W|None|—|Unbuilt|Escape all content|
-|CS-14-23|Multi-file selection|Queued|UI|W|None|—|Unbuilt|Escape all content|
+|CS-14-17|Engines|Partial|UI|Browser|Pending|—|Preview only|Escape all content|
+|CS-14-18|Cases|Partial|UI|Linux Chromium|UI smoke|Browser preview|Session only, text or inventory only|Escape all content|
+|CS-14-19|Report center|Partial|UI|Linux Chromium|UI smoke|Browser preview|Session only, text or inventory only|Escape all content|
+|CS-14-20|Settings|Partial|UI|Browser|Pending|—|Preview only|Escape all content|
+|CS-14-21|Accessibility|Partial|UI|Browser|Pending|—|Preview only|Escape all content|
+|CS-14-22|Owner preview|Partial|UI|Browser|Pending|—|Preview only|Escape all content|
+|CS-14-23|Multi-file selection|Partial|UI|Browser|Pending|—|Preview only|Escape all content|
 |CS-14-24|Honest progress|Queued|UI|W|None|—|Unbuilt|Escape all content|
 |CS-15-01|Rust|Gate|Review|W|None|—|Unbuilt|Least privilege|
 |CS-15-02|Python|Gate|Review|W|None|—|Unbuilt|Least privilege|
@@ -274,7 +274,7 @@ Planning baseline. No runtime capability verified. Candidate names are provision
 |CS-15-18|GUI|Gate|Review|W|None|—|Unbuilt|Least privilege|
 |CS-15-19|Plugin support|Gate|Review|W|None|—|Unbuilt|Least privilege|
 |CS-16-01|PDF|Gate|Review|W|None|—|Unbuilt|Escape exports|
-|CS-16-02|JSON|Gate|Review|W|None|—|Unbuilt|Escape exports|
+|CS-16-02|JSON|Partial|UI|Linux Chromium|UI smoke|Browser preview|Session only, text or inventory only|Escape exports|
 |CS-16-03|HTML|Gate|Review|W|None|—|Unbuilt|Escape exports|
 |CS-16-04|CSV|Gate|Review|W|None|—|Unbuilt|Escape exports|
 |CS-16-05|Manifest|Gate|Review|W|None|—|Unbuilt|Escape exports|

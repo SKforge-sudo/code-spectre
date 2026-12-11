@@ -13,3 +13,5 @@ Windows 11 first. Browser preview uses local session state, explicit file select
 |Behavioral data|Accept schema-validated imported reports only. Any future VM requires separate operator approval, disposable snapshots, denied network and shared folders, resource limits and teardown review.|
 
 A partial job retains error provenance and cannot mark a case clean. Never overwrite source evidence. Require explicit review before expanding access.
+
+Frontend review build uses plain JavaScript and CSS to allow single-file distribution. No Tauri, React or backend installed. Case state lives in tab memory. Treat exports as sensitive. Neither CSP nor a byte limit constitutes parser sandboxing.

@@ -14,3 +14,19 @@ jobs:
           test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
           git checkout --detach FETCH_HEAD
       - run: python3 tools/check.py
+  preview:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/desktop
+    steps:
+      - name: Fetch public SHA-256 repository
+        working-directory: .
+        run: |
+          git init --object-format=sha256 .
+          git fetch --depth=1 --no-tags "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - run: npm ci --ignore-scripts
+      - run: node --check app.js && node build.cjs
+      - run: git diff --exit-code -- code-spectre.html && sha256sum -c SHA256SUMS
