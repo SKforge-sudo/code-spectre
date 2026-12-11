@@ -1,8 +1,8 @@
 .env*
 *.pem
-evidence/
-cases/
-reports/
+/evidence/
+/cases/
+/reports/
 node_modules/
 dist/
 target/
