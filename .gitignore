@@ -1,0 +1,8 @@
+.env*
+*.pem
+evidence/
+cases/
+reports/
+node_modules/
+dist/
+target/
