@@ -1,6 +1,6 @@
-# Application isolation and integrity policy
+# CODE SPECTRE · Application isolation and integrity policy
 
-Scope of `packages/security` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/security` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
 
 - [audit](audit/README.md)
 - [integrity](integrity/README.md)

@@ -1,3 +1,3 @@
-# Window layout, keyboard navigation and panel routing
+# CODE SPECTRE · Window layout, keyboard navigation and panel routing
 
-Scope of `apps/desktop/src/shell` in the [architecture map](../../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `apps/desktop/src/shell` · [Architecture](../../../../architecture/README.md) · [Status](../../../../FEATURE_MATRIX.md)

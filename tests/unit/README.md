@@ -1,3 +1,5 @@
-# Unit
+# CODE SPECTRE · Unit
 
-Reserved for unit within `tests`. Directory only. Implementation and testing are pending.
+Test each transformation against valid, missing and malformed fields. Use deterministic clocks and synthetic identifiers.
+
+Project guide · `tests/unit` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)

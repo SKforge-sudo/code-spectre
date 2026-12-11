@@ -1,3 +1,5 @@
-# Design
+# CODE SPECTRE · Design
 
-Reserved for design within `docs`. Directory only. Implementation and testing are pending.
+The [dashboard screenshot](dashboard.png) shows the browser preview with synthetic fixtures. Refresh it from the UI smoke test after visible changes.
+
+Project guide · `docs/design` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)

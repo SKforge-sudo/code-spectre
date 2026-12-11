@@ -1,3 +1,5 @@
-# Cases
+# CODE SPECTRE · Cases
 
-Reserved for cases within `apps/desktop/src`. Directory only. Implementation and testing are pending.
+Keep the selected file scoped to the active case. Switching to an empty case must clear the previous preview.
+
+Design scope · `apps/desktop/src/cases` · [Architecture](../../../../architecture/README.md) · [Status](../../../../FEATURE_MATRIX.md)

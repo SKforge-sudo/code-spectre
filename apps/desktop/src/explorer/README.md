@@ -1,3 +1,5 @@
-# Explorer
+# CODE SPECTRE · Explorer
 
-Reserved for explorer within `apps/desktop/src`. Directory only. Implementation and testing are pending.
+Filter by file name and distinguish extensions from validated formats. A filtered list must preserve selection identity.
+
+Design scope · `apps/desktop/src/explorer` · [Architecture](../../../../architecture/README.md) · [Status](../../../../FEATURE_MATRIX.md)

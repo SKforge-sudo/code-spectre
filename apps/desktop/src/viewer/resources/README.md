@@ -1,3 +1,3 @@
-# Resource inventory with inert previews
+# CODE SPECTRE · Resource inventory with inert previews
 
-Scope of `apps/desktop/src/viewer/resources` in the [architecture map](../../../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `apps/desktop/src/viewer/resources` · [Architecture](../../../../../architecture/README.md) · [Status](../../../../../FEATURE_MATRIX.md)

@@ -1,3 +1,3 @@
-# Colors, typography, spacing and contrast tokens
+# CODE SPECTRE · Colors, typography, spacing and contrast tokens
 
-Scope of `apps/desktop/src/theme` in the [architecture map](../../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `apps/desktop/src/theme` · [Architecture](../../../../architecture/README.md) · [Status](../../../../FEATURE_MATRIX.md)

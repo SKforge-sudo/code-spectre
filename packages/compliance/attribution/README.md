@@ -1,3 +1,3 @@
-# Copyright notices and third-party credits
+# CODE SPECTRE · Copyright notices and third-party credits
 
-Scope of `packages/compliance/attribution` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/compliance/attribution` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

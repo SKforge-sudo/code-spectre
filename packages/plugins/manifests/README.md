@@ -1,3 +1,3 @@
-# Extension metadata and compatibility constraints
+# CODE SPECTRE · Extension metadata and compatibility constraints
 
-Scope of `packages/plugins/manifests` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/plugins/manifests` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

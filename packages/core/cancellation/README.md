@@ -1,3 +1,3 @@
-# Timeout and user cancellation propagation
+# CODE SPECTRE · Timeout and user cancellation propagation
 
-Scope of `packages/core/cancellation` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/core/cancellation` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

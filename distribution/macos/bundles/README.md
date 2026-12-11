@@ -1,3 +1,3 @@
-# Application bundle definitions
+# CODE SPECTRE · Application bundle definitions
 
-Scope of `distribution/macos/bundles` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `distribution/macos/bundles` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

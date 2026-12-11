@@ -1,3 +1,5 @@
-# Consent
+# CODE SPECTRE · Consent
 
-Reserved for consent within `packages/ai`. Directory only. Implementation and testing are pending.
+Bind consent to the reviewed provider, destination and payload. Invalidate approval when any of those values changes.
+
+Design scope · `packages/ai/consent` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

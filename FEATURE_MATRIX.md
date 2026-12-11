@@ -1,6 +1,6 @@
-# Master capability register
+# CODE SPECTRE · Capability register
 
-Planning baseline. No runtime capability verified. Candidate names are provisional. Review means no engine or license cleared. UI means original frontend with Lucide ISC and MIT icons. Governance rows have no runtime dependency. W means Windows target only, no supported build. Gate means deferred until preview approval and individual scope review. Design means documentation only. Preview rows refer to tests/ui/preview.py and Linux Chromium only.
+Preview results apply only to the listed browser interactions. Candidate names are provisional. Review means no engine or license cleared. UI means original frontend with Lucide ISC and MIT icons. Governance rows have no runtime dependency. W means Windows target only, no supported build. Gate means deferred until preview approval and individual scope review. Design means documentation only. Preview rows refer to tests/ui/preview.py and Linux Chromium only.
 
 |ID|Capability|Status|Candidate and license|Platform|Tests|Verified|Limitation|Security control|
 |---|---|---|---|---|---|---|---|---|
@@ -330,9 +330,9 @@ Planning baseline. No runtime capability verified. Candidate names are provision
 |CS-20-07|Benchmarks|Design|Governance|—|None|—|Pending review|Private review|
 |CS-20-08|Regression|Design|Governance|—|None|—|Pending review|Private review|
 |CS-20-09|Benign fixtures|Design|Governance|—|None|—|Pending review|Private review|
-|CS-21-01|Repository documents|Design|Governance|—|None|—|Pending review|Private review|
-|CS-21-02|CI builds|Design|Governance|—|None|—|Pending review|Private review|
-|CS-21-03|CI tests|Design|Governance|—|None|—|Pending review|Private review|
+|CS-21-01|Repository documents|Reviewed|Governance|Linux|tools/check.py|Local links and notices|External URLs checked selectively|Private disclosure route|
+|CS-21-02|CI builds|Partial|Node.js|Linux|GitHub Actions|HTML rebuild and digest|Preview only|Locked install|
+|CS-21-03|CI tests|Partial|Python|Linux|GitHub Actions|Register and links|UI tested locally|Synthetic fixtures|
 |CS-21-04|Dependency checks|Design|Governance|—|None|—|Pending review|Private review|
 |CS-21-05|Release integrity|Design|Governance|—|None|—|Pending review|Private review|
 |CS-21-06|Feature branches|Design|Governance|—|None|—|Pending review|Private review|

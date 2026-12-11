@@ -1,5 +1,15 @@
-# Desktop preview brief
+# CODE SPECTRE · Desktop preview
 
-Design a dark graphite workspace with a cyan focus ring, case navigation, central file list and right inspection pane. Start with an empty case. Support keyboard file selection and drop, bounded read-only hex preview and clear session reset. Explain unavailable engines without simulated results. Build after repository setup.
+[Run the preview](../../INSTALLATION.md) · [Verify a change](../../TESTING.md) · [System design](../../ARCHITECTURE.md)
 
-Preview available for review. Source files are index.in, style.css, app.js and build.cjs. See the root installation guide.
+|File|Responsibility|
+|---|---|
+|[index.in](index.in)|Document structure, content security policy, sidebar and dialogs.|
+|[style.css](style.css)|Responsive layout, contrast and focus styles.|
+|[app.js](app.js)|Temporary cases, demo data, bounded viewers, search and inventory export.|
+|[build.cjs](build.cjs)|Embeds the feature catalog, icon SVGs, CSS, JavaScript and license notices.|
+|[package-lock.json](package-lock.json)|Pins the icon package and integrity digest.|
+|[code-spectre.html](code-spectre.html)|Generated offline preview. Rebuild from the sources above.|
+|[SHA256SUMS](SHA256SUMS)|Unsigned digest for the generated HTML.|
+
+The [presentation modules](src/README.md) and [native host](native/README.md) describe the proposed desktop design. Today's preview runs entirely in the browser.

@@ -1,3 +1,5 @@
-# Cases
+# CODE SPECTRE · Cases
 
-Reserved for cases within `packages/contracts`. Directory only. Implementation and testing are pending.
+Define case identity, creation time and access scope. Keep display names distinct from identifiers.
+
+Design scope · `packages/contracts/cases` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

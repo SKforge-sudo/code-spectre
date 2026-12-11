@@ -1,3 +1,3 @@
-# Release inventory and digest generation
+# CODE SPECTRE · Release inventory and digest generation
 
-Scope of `tools/release` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Project guide · `tools/release` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)

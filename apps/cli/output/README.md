@@ -1,3 +1,5 @@
-# Output
+# CODE SPECTRE · Output
 
-Reserved for output within `apps/cli`. Directory only. Implementation and testing are pending.
+Keep structured results on standard output and diagnostics on standard error. Redact both channels.
+
+Design scope · `apps/cli/output` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

@@ -1,3 +1,5 @@
-# Citations
+# CODE SPECTRE · Citations
 
-Reserved for citations within `packages/ai`. Directory only. Implementation and testing are pending.
+Associate generated statements with approved evidence IDs. Flag statements that cannot be traced to a result.
+
+Design scope · `packages/ai/citations` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

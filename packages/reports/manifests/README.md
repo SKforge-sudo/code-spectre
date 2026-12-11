@@ -1,3 +1,5 @@
-# Manifests
+# CODE SPECTRE · Manifests
 
-Reserved for manifests within `packages/reports`. Directory only. Implementation and testing are pending.
+List artifact identifiers, versions, sizes and digests. Clearly label missing verification data.
+
+Design scope · `packages/reports/manifests` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

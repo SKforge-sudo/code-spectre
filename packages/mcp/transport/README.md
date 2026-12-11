@@ -1,3 +1,3 @@
-# Local stdio message handling
+# CODE SPECTRE · Local stdio message handling
 
-Scope of `packages/mcp/transport` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/mcp/transport` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

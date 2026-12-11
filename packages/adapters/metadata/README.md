@@ -1,3 +1,5 @@
-# Metadata
+# CODE SPECTRE · Metadata
 
-Reserved for metadata within `packages/adapters`. Directory only. Implementation and testing are pending.
+Retain each metadata field's origin and uncertainty. Never treat embedded author text as verified identity.
+
+Design scope · `packages/adapters/metadata` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

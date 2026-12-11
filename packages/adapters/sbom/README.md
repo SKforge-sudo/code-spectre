@@ -1,3 +1,5 @@
-# Sbom
+# CODE SPECTRE · Sbom
 
-Reserved for sbom within `packages/adapters`. Directory only. Implementation and testing are pending.
+Normalize component identifiers, dependency edges and inventory scope. Distinguish absent data from an empty dependency set.
+
+Design scope · `packages/adapters/sbom` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

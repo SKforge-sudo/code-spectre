@@ -1,6 +1,6 @@
-# Read-only analysis boundaries
+# CODE SPECTRE · Read-only analysis boundaries
 
-Scope of `packages/adapters` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/adapters` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
 
 - [archives](archives/README.md)
 - [behavior-reports](behavior-reports/README.md)

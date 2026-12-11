@@ -1,6 +1,6 @@
-# Desktop presentation and session state
+# CODE SPECTRE · Desktop presentation and session state
 
-Scope of `apps/desktop/src` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `apps/desktop/src` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)
 
 - [accessibility](accessibility/README.md)
 - [assistant](assistant/README.md)

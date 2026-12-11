@@ -1,3 +1,5 @@
-# Orchestration
+# CODE SPECTRE · Orchestration
 
-Reserved for orchestration within `packages/core`. Directory only. Implementation and testing are pending.
+Validate case scope, select an approved worker and record completion status before publishing results.
+
+Design scope · `packages/core/orchestration` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

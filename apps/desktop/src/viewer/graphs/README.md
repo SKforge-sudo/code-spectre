@@ -1,3 +1,3 @@
-# Read-only control flow and dependency diagrams
+# CODE SPECTRE · Read-only control flow and dependency diagrams
 
-Scope of `apps/desktop/src/viewer/graphs` in the [architecture map](../../../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `apps/desktop/src/viewer/graphs` · [Architecture](../../../../../architecture/README.md) · [Status](../../../../../FEATURE_MATRIX.md)

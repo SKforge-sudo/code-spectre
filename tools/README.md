@@ -1,6 +1,6 @@
-# Developer utilities
+# CODE SPECTRE · Developer utilities
 
-Scope of `tools` in the [architecture map](../architecture/README.md). This layout reserves space for development. See the [feature matrix](../FEATURE_MATRIX.md) for implementation status.
+Project guide · `tools` · [Architecture](../architecture/README.md) · [Status](../FEATURE_MATRIX.md)
 
 - [build](build/README.md)
 - [licenses](licenses/README.md)

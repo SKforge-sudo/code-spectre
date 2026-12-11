@@ -1,3 +1,5 @@
-# Audit
+# CODE SPECTRE · Audit
 
-Reserved for audit within `packages/mcp`. Directory only. Implementation and testing are pending.
+Record request type, case scope, access decision and outcome without persisting returned data.
+
+Design scope · `packages/mcp/audit` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

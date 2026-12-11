@@ -1,6 +1,6 @@
-# Read-only client integration
+# CODE SPECTRE · Read-only client integration
 
-Scope of `packages/mcp` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/mcp` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
 
 - [audit](audit/README.md)
 - [authorization](authorization/README.md)

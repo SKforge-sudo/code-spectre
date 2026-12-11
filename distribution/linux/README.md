@@ -1,3 +1,7 @@
-# Linux
+# CODE SPECTRE · Linux
 
-Reserved for linux within `distribution`. Directory only. Implementation and testing are pending.
+Document supported architectures, system libraries and clean uninstall results for each proposed package.
+
+Design scope · `distribution/linux` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
+
+- [packages](packages/README.md)

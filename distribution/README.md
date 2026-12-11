@@ -1,6 +1,6 @@
-# Platform packaging
+# CODE SPECTRE · Platform packaging
 
-Scope of `distribution` in the [architecture map](../architecture/README.md). This layout reserves space for development. See the [feature matrix](../FEATURE_MATRIX.md) for implementation status.
+Design scope · `distribution` · [Architecture](../architecture/README.md) · [Status](../FEATURE_MATRIX.md)
 
 - [linux](linux/README.md)
 - [macos](macos/README.md)

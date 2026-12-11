@@ -1,3 +1,5 @@
-# Limits
+# CODE SPECTRE · Limits
 
-Reserved for limits within `packages/core`. Directory only. Implementation and testing are pending.
+Set time, memory and output budgets per adapter. Record which limit ended a task.
+
+Design scope · `packages/core/limits` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

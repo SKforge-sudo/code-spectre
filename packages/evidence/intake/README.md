@@ -1,3 +1,3 @@
-# Selected file identity and read-only intake
+# CODE SPECTRE · Selected file identity and read-only intake
 
-Scope of `packages/evidence/intake` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/evidence/intake` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

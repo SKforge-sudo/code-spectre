@@ -1,3 +1,5 @@
-# Pdf
+# CODE SPECTRE · Pdf
 
-Reserved for pdf within `packages/reports`. Directory only. Implementation and testing are pending.
+Preserve evidence references, limitations and page numbers across long tables and localized text.
+
+Design scope · `packages/reports/pdf` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

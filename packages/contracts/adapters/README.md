@@ -1,3 +1,3 @@
-# Engine capabilities and bounded response formats
+# CODE SPECTRE · Engine capabilities and bounded response formats
 
-Scope of `packages/contracts/adapters` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/contracts/adapters` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

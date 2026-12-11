@@ -1,3 +1,3 @@
-# Repeatable application builds
+# CODE SPECTRE · Repeatable application builds
 
-Scope of `tools/build` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Project guide · `tools/build` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)

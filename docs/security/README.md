@@ -1,3 +1,3 @@
-# Trust boundaries, privacy review and disclosure guidance
+# CODE SPECTRE · Trust boundaries, privacy review and disclosure guidance
 
-Scope of `docs/security` in the [architecture map](../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../FEATURE_MATRIX.md) for implementation status.
+Project guide · `docs/security` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)

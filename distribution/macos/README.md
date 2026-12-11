@@ -1,3 +1,7 @@
-# Macos
+# CODE SPECTRE · Macos
 
-Reserved for macos within `distribution`. Directory only. Implementation and testing are pending.
+Record bundle requirements, processor coverage and verification results before advertising macOS support.
+
+Design scope · `distribution/macos` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)
+
+- [bundles](bundles/README.md)

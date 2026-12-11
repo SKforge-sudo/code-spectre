@@ -1,3 +1,5 @@
-# Cache
+# CODE SPECTRE · Cache
 
-Reserved for cache within `packages/core`. Directory only. Implementation and testing are pending.
+Key derived results by case, digest, engine version and configuration. Invalidate stale entries on policy changes.
+
+Design scope · `packages/core/cache` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

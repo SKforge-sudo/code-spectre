@@ -1,3 +1,3 @@
-# Versioned schema upgrades and rollback checks
+# CODE SPECTRE · Versioned schema upgrades and rollback checks
 
-Scope of `packages/evidence/storage/migrations` in the [architecture map](../../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/evidence/storage/migrations` · [Architecture](../../../../architecture/README.md) · [Status](../../../../FEATURE_MATRIX.md)

@@ -1,3 +1,5 @@
-# Robustness
+# CODE SPECTRE · Robustness
 
-Reserved for robustness within `tests`. Directory only. Implementation and testing are pending.
+Check empty, truncated and oversized synthetic inputs. Confirm bounded failures preserve the original input.
+
+Project guide · `tests/robustness` · [Architecture](../../architecture/README.md) · [Status](../../FEATURE_MATRIX.md)

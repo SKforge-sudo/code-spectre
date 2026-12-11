@@ -1,3 +1,3 @@
-# Executive and technical report layouts
+# CODE SPECTRE · Executive and technical report layouts
 
-Scope of `packages/reports/templates` in the [architecture map](../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `packages/reports/templates` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

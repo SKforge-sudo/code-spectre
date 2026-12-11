@@ -1,3 +1,3 @@
-# Translation resources and locale-aware dates
+# CODE SPECTRE · Translation resources and locale-aware dates
 
-Scope of `apps/desktop/src/i18n` in the [architecture map](../../../../architecture/README.md). This layout reserves space for development. See the [feature matrix](../../../../FEATURE_MATRIX.md) for implementation status.
+Design scope · `apps/desktop/src/i18n` · [Architecture](../../../../architecture/README.md) · [Status](../../../../FEATURE_MATRIX.md)

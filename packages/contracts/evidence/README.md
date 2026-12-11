@@ -1,3 +1,5 @@
-# Evidence
+# CODE SPECTRE · Evidence
 
-Reserved for evidence within `packages/contracts`. Directory only. Implementation and testing are pending.
+Describe a read-only item by opaque ID, size, source and observed digest. Avoid exposing host paths.
+
+Design scope · `packages/contracts/evidence` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)

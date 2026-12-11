@@ -1,3 +1,5 @@
-# Schemas
+# CODE SPECTRE · Schemas
 
-Reserved for schemas within `packages/mcp`. Directory only. Implementation and testing are pending.
+Limit requests to known fields and bounded identifiers. Return structured errors without revealing local paths.
+
+Design scope · `packages/mcp/schemas` · [Architecture](../../../architecture/README.md) · [Status](../../../FEATURE_MATRIX.md)
