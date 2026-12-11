@@ -13,6 +13,7 @@
 <small>Management</small>
 <button data-page="Cases">@icon:BriefcaseBusiness Cases</button>
 <button data-page="Reports">@icon:Files Reports</button>
+<button data-page="Features">@icon:ListTree Features</button>
 <button data-page="Engines">@icon:Boxes Engines</button>
 </nav>
 <div class="bottom"><button data-page="Settings">@icon:Settings2 Settings</button>

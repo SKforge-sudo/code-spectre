@@ -12,6 +12,7 @@ with sync_playwright() as driver:
     page.click('#newCase')
     page.fill('#name','Review')
     page.click('#ok')
+    page.wait_for_function("document.querySelector('#crumb').textContent === 'Review'")
     assert page.locator('.entry').count()==0
     page.set_input_files('#picker',{'name':'safe.txt','mimeType':'text/plain','buffer':b'<b>Hi</b>'+b'A'*5000})
     page.fill('.search input','absent')
@@ -32,6 +33,11 @@ with sync_playwright() as driver:
     page.click('[data-page="Cases"]')
     page.click('[data-case="0"]')
     assert page.evaluate('document.body.scrollWidth<=390')
+    page.click('[data-page="Features"]')
+    assert page.locator("details").count()==9
+    page.locator("summary").last.click()
+    assert "JSON inventory" in page.locator("details").last.inner_text()
+    assert page.evaluate("document.body.scrollWidth<=390")
     assert not errors,errors
     print('Preview checks passed')
     browser.close()
